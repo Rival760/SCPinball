@@ -3,16 +3,20 @@
 
 ##! mode: ball_save
 mode:
-  start_events: ball_started
+  #start_events: ball_started    #can't figure out how to make ball_save not show up as priority when ball_started happens
   stop_events: ball_ending
+  priority: 150
 
 
 ball_saves:
   ball_save:
     active_time: 8s
     hurry_up_time: 5s
+    grace_period: 2s
     timer_start_events: balldevice_bd_trough_ball_eject_success
     balls_to_save: 1
+    auto_launch: true
+    enable_events: mode_base_started
     early_ball_save_events: s_left_outlane_active, s_right_outlane_active
 
 slide_player:

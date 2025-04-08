@@ -16,13 +16,15 @@ event_player:
   mode_base_will_stop:
     - stop_mode_bumpers
     - stop_hero_select_mode
-  right_bumper_shot_hit: start_mode_hurryup
+  right_bumpershot_hit: start_mode_hurryup
 
 sound_player:
   mode_base_started:
     WoL1:
       bus: music
-
+  my_first_shot_hit:
+    Probe:
+      bus: effects
 
 
 variable_player: 
@@ -33,13 +35,28 @@ variable_player:
     score: 1025
     gas: 50
     supply: 1
+  timer_base_timer_tick: #timer for base mode
+    base_timer_minutes:
+      int: device.timers.base_timer.ticks / 60
+      action: set
+    base_timer_seconds:
+      int: device.timers.base_timer.ticks % 60
+      action: set
   
 shots:
   my_first_shot:
     switch: s_right_inlane
 
-  right_bumper_shot:
+  right_bumpershot:
     switches: s_right_bumper
 
 slide_player:
   mode_base_started: base
+
+timers: #for base mode
+  base_timer:
+    start_value: 0
+    end_value: 100000
+    control_events:
+      - action: start
+        event: mode_base_started

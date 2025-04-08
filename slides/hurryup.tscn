@@ -1,0 +1,51 @@
+[gd_scene load_steps=5 format=3 uid="uid://qf0s7w8q2k5a"]
+
+[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_kbnc3"]
+[ext_resource type="Texture2D" uid="uid://dsn0raartr05b" path="res://data/images/THP3zR7.png" id="2_d72ij"]
+[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_px1h6"]
+[ext_resource type="FontFile" uid="uid://cn5gp36tail6t" path="res://data/fonts/EuroStyle Normal.ttf" id="3_n2rlo"]
+
+[node name="Hurryup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kbnc3")
+
+[node name="Thp3zR7" type="Sprite2D" parent="."]
+position = Vector2(683, 384)
+scale = Vector2(0.711458, 0.711111)
+texture = ExtResource("2_d72ij")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 100.0
+offset_bottom = 383.0
+grow_horizontal = 2
+theme_override_constants/separation = 120
+
+[node name="Hurry Up!" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_n2rlo")
+theme_override_font_sizes/font_size = 96
+text = "HURRY UP!"
+horizontal_alignment = 1
+
+[node name="Hurryup_Current" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_n2rlo")
+theme_override_font_sizes/font_size = 100
+text = "100,000"
+horizontal_alignment = 1
+script = ExtResource("2_px1h6")
+variable_type = 1
+variable_name = "current_hurryup"
+comma_separate = true
+initialize_empty = false
+update_event = "hurryup_value"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://eeux2q375heh"]
+[gd_scene load_steps=16 format=3 uid="uid://eeux2q375heh"]
 
 [ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ag2sm"]
 [ext_resource type="VideoStream" path="res://data/videos/StarCraft II Legacy of the Void Opening Cinematic.ogv" id="2_574nh"]
@@ -12,6 +12,7 @@
 [ext_resource type="FontFile" uid="uid://cn5gp36tail6t" path="res://data/fonts/EuroStyle Normal.ttf" id="6_iqu0a"]
 [ext_resource type="Texture2D" uid="uid://bnyavkfekag3i" path="res://data/images/attract/StarCraft_Logo.png" id="8_viow0"]
 [ext_resource type="Texture2D" uid="uid://c5thhbecmno8y" path="res://data/images/peter-lee-s5wcs-hyrda3.jpg" id="10_auh8a"]
+[ext_resource type="Texture2D" uid="uid://jxy54fnjbi5i" path="res://data/images/StarCraft II Screenshot 2025.04.07 - 20.59.06.75.png" id="10_h0ot2"]
 [ext_resource type="Texture2D" uid="uid://4tlfyr1xdlkn" path="res://data/images/attract/Play_Button.PNG" id="13_x3xu6"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_woms2"]
@@ -41,23 +42,24 @@ script = ExtResource("3_am0ht")
 preview_in_editor = true
 
 [node name="Code version" type="Label" parent="."]
+visible = false
 layout_mode = 0
 offset_top = 15.0
 offset_right = 1336.0
 offset_bottom = 751.0
 size_flags_horizontal = 8
 size_flags_vertical = 8
-theme_override_colors/font_color = Color(0.840347, 0.446505, 7.70092e-07, 1)
+theme_override_colors/font_color = Color(0.610372, 0.945117, 0.961261, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/line_spacing = 18
+theme_override_constants/line_spacing = 6
 theme_override_constants/shadow_offset_y = 0
 theme_override_constants/outline_size = 20
 theme_override_constants/shadow_outline_size = 37
 theme_override_fonts/font = ExtResource("6_iqu0a")
 theme_override_font_sizes/font_size = 16
-text = "Code v 0.1  
-Brice Ambrecht  
-Project JAN 2025 - Current"
+text = "CODE V 0.1
+BRICE AMBRECHT
+PROJECT: JAN 2025 - Current"
 horizontal_alignment = 2
 vertical_alignment = 2
 
@@ -67,32 +69,36 @@ script = ExtResource("4_fyot2")
 carousel_name = "attract"
 
 [node name="starcraft_logo" type="Sprite2D" parent="Attract"]
+visible = false
 position = Vector2(665, 442)
 scale = Vector2(1.57, 1.57)
 texture = ExtResource("8_viow0")
 
 [node name="blizzard_logo" type="Sprite2D" parent="Attract"]
+visible = false
 position = Vector2(732, 382)
 texture = SubResource("CompressedTexture2D_woms2")
 
 [node name="mpf_logo" type="Sprite2D" parent="Attract"]
+visible = false
 position = Vector2(675, 529)
 scale = Vector2(2, 2)
 texture = ExtResource("6_2spuy")
 
 [node name="credits" type="Label" parent="Attract"]
+visible = false
 layout_mode = 0
 offset_right = 1352.0
 offset_bottom = 768.0
-theme_override_colors/font_color = Color(0.785035, 0.402725, 0.0808977, 1)
+theme_override_colors/font_color = Color(0.610372, 0.945117, 0.961261, 1)
 theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = 0
 theme_override_constants/outline_size = 20
 theme_override_constants/shadow_outline_size = 37
-theme_override_fonts/font = ExtResource("3_taiwo")
+theme_override_fonts/font = ExtResource("6_iqu0a")
 theme_override_font_sizes/font_size = 91
-text = "Credits Text"
+text = "CREDITS TEXT"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("5_nki8n")
@@ -103,30 +109,35 @@ variable_name = "credits_string"
 
 [node name="Player 1 Score" type="Label" parent="Attract/last_scores_1p"]
 z_index = 1
-offset_left = 17.0
-offset_top = 155.0
-offset_right = 582.0
-offset_bottom = 315.0
+offset_left = 175.0
+offset_top = 217.0
+offset_right = 416.0
+offset_bottom = 246.0
+theme_override_colors/font_color = Color(0.0313726, 0.184314, 0.67451, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = 3
 theme_override_constants/shadow_offset_y = 3
 theme_override_fonts/font = ExtResource("6_iqu0a")
-theme_override_font_sizes/font_size = 70
+theme_override_font_sizes/font_size = 35
 text = "PLAYER 1 SCORE"
-metadata/_edit_use_anchors_ = true
 
 [node name="player1_score" type="Label" parent="Attract/last_scores_1p/Player 1 Score"]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.829876
+anchor_top = -12.0345
+anchor_right = -0.829876
+anchor_bottom = -12.0345
 offset_left = -3.0
 offset_top = -155.0
 offset_right = 1281.0
 offset_bottom = 374.0
-theme_override_colors/font_color = Color(0.0272491, 0.410882, 0.614078, 1)
+theme_override_colors/font_color = Color(0.741995, 0.887006, 0.997574, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_offset_x = 3
 theme_override_constants/shadow_offset_y = 3
 theme_override_fonts/font = ExtResource("6_iqu0a")
-theme_override_font_sizes/font_size = 80
+theme_override_font_sizes/font_size = 30
 text = "123456"
 vertical_alignment = 1
 script = ExtResource("5_nki8n")
@@ -135,6 +146,19 @@ variable_name = "player1_score"
 comma_separate = true
 min_digits = 2
 metadata/_edit_use_anchors_ = true
+
+[node name="Last Game Played" type="Label" parent="Attract/last_scores_1p"]
+offset_right = 1368.0
+offset_bottom = 130.0
+theme_override_font_sizes/font_size = 91
+text = "LAST GAME PLAYED"
+horizontal_alignment = 1
+
+[node name="StarCraftIiScreenshot2025_04_07-20_59_06_75" type="Sprite2D" parent="Attract/last_scores_1p"]
+position = Vector2(681, 427.25)
+scale = Vector2(0.717578, 0.623264)
+texture = ExtResource("10_h0ot2")
+metadata/_edit_lock_ = true
 
 [node name="last_scores_2p" type="Node2D" parent="Attract"]
 visible = false
@@ -148,6 +172,16 @@ theme_override_fonts/font = ExtResource("6_iqu0a")
 theme_override_font_sizes/font_size = 56
 text = "PLAYER 2 SCORE"
 horizontal_alignment = 2
+
+[node name="Last Game Played2" type="Label" parent="Attract/last_scores_2p/Player 2 Score"]
+layout_mode = 0
+offset_left = -752.0
+offset_top = -155.0
+offset_right = 616.0
+offset_bottom = -25.0
+theme_override_font_sizes/font_size = 91
+text = "LAST GAME PLAYED"
+horizontal_alignment = 1
 
 [node name="player2_score" type="Label" parent="Attract/last_scores_2p/Player 2 Score"]
 layout_mode = 0
@@ -266,6 +300,13 @@ variable_name = "player3_score"
 comma_separate = true
 min_digits = 2
 
+[node name="Last Game Played3" type="Label" parent="Attract/last_scores_3p"]
+offset_right = 1368.0
+offset_bottom = 130.0
+theme_override_font_sizes/font_size = 91
+text = "LAST GAME PLAYED"
+horizontal_alignment = 1
+
 [node name="last_scores_4p" type="Node2D" parent="Attract"]
 visible = false
 
@@ -345,7 +386,15 @@ variable_name = "player2_score"
 comma_separate = true
 min_digits = 2
 
+[node name="Last Game Played4" type="Label" parent="Attract/last_scores_4p"]
+offset_right = 1368.0
+offset_bottom = 130.0
+theme_override_font_sizes/font_size = 91
+text = "LAST GAME PLAYED"
+horizontal_alignment = 1
+
 [node name="high_score" type="Sprite2D" parent="Attract"]
+visible = false
 z_index = -1
 position = Vector2(688, 522)
 texture = ExtResource("10_auh8a")
