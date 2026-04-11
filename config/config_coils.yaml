@@ -2,29 +2,38 @@
 
 coils:
   c_flipper_left_main:
-    number:
-    default_pulse_ms: 20
+    number: 3208-3
+    default_pulse_ms: 10  #20 was default
   c_flipper_left_hold:
-    number:
-    default_pulse_ms: 20
+    number: 3208-2
     allow_enable: true
   c_flipper_right_main:
-    number:
+    number: 3208-5
+    default_pulse_ms: 10
   c_flipper_right_hold:
-    number:
+    number: 3208-4
     allow_enable: true
+  c_left_sling:
+    number: 3208-7
+    default_pulse_ms: 1 #20 was default
+    tags: playfield_active
+    platform_settings:
+      recycle_ms: 40
+  c_right_sling:
+    number: 3208-6
+    default_pulse_ms: 3 #20 was default
+    platform_settings:
+      recycle_ms: 40
   c_trough_eject:
-    number: 3
-  c_left_slingshot:
-    number: 11
-  c_right_slingshot:
-    number: 12
+    number: 3208-1
+    default_pulse_ms: 20
 
-#the below screws everything up
-#autofire_coils:  
-  #left_slingshot:
-    #coil: c_left_slingshot
-    #switch: s_left_slingshot
-  #right_slingshot:
-    #coil: c_right_slingshot
-    #switch: s_right_slingshot
+autofire_coils:
+  left_sling:
+    coil: c_left_sling
+    switch: s_left_sling
+    enable_events: ball_starting
+  right_sling:
+    coil: c_right_sling
+    switch: s_right_sling
+    enable_events: ball_starting

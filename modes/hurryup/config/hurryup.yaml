@@ -8,7 +8,7 @@ mode:
 event_player:
   timer_hurryup_timer_complete: stop_mode_hurryup
   hurryup_hit: stop_mode_hurryup
-  timer_hurryup_timer_tick: 
+  timer_hurryup_timer_tick:
     hurryup_value:
       current_hurryup:
         type: int
@@ -16,7 +16,7 @@ event_player:
 
 shots:
   hurryup:
-    switch: s_right_bumper
+    switch: s_bc_target_1,
 
 slide_player:
   mode_hurryup_started: hurryup

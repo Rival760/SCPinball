@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://eeux2q375heh"]
+[gd_scene load_steps=17 format=3 uid="uid://eeux2q375heh"]
 
 [ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ag2sm"]
 [ext_resource type="VideoStream" path="res://data/videos/StarCraft II Legacy of the Void Opening Cinematic.ogv" id="2_574nh"]
@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://c5thhbecmno8y" path="res://data/images/peter-lee-s5wcs-hyrda3.jpg" id="10_auh8a"]
 [ext_resource type="Texture2D" uid="uid://jxy54fnjbi5i" path="res://data/images/StarCraft II Screenshot 2025.04.07 - 20.59.06.75.png" id="10_h0ot2"]
 [ext_resource type="Texture2D" uid="uid://4tlfyr1xdlkn" path="res://data/images/attract/Play_Button.PNG" id="13_x3xu6"]
+[ext_resource type="Texture2D" uid="uid://cbuvuo8q17qfe" path="res://data/images/High_score_Master.PNG" id="15_s0uyb"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_woms2"]
 
@@ -37,7 +38,6 @@ offset_bottom = 959.0
 stream = ExtResource("2_574nh")
 autoplay = true
 expand = true
-loop = true
 script = ExtResource("3_am0ht")
 preview_in_editor = true
 
@@ -106,6 +106,7 @@ variable_type = 2
 variable_name = "credits_string"
 
 [node name="last_scores_1p" type="Node2D" parent="Attract"]
+visible = false
 
 [node name="Player 1 Score" type="Label" parent="Attract/last_scores_1p"]
 z_index = 1
@@ -394,7 +395,6 @@ text = "LAST GAME PLAYED"
 horizontal_alignment = 1
 
 [node name="high_score" type="Sprite2D" parent="Attract"]
-visible = false
 z_index = -1
 position = Vector2(688, 522)
 texture = ExtResource("10_auh8a")
@@ -402,9 +402,9 @@ metadata/_edit_lock_ = true
 
 [node name="high_score_name" type="Label" parent="Attract/high_score"]
 z_index = 1
-offset_left = -531.0
+offset_left = -367.0
 offset_top = -240.0
-offset_right = -334.0
+offset_right = -170.0
 offset_bottom = -143.0
 theme = ExtResource("5_mnfh1")
 theme_override_colors/font_color = Color(0.0272491, 0.410882, 0.614078, 1)
@@ -437,9 +437,9 @@ variable_name = "score1_label"
 
 [node name="high_score_value" type="Label" parent="Attract/high_score"]
 z_index = 1
-offset_left = 207.0
+offset_left = 64.0
 offset_top = -240.0
-offset_right = 534.0
+offset_right = 391.0
 offset_bottom = -143.0
 theme = ExtResource("5_mnfh1")
 theme_override_colors/font_color = Color(0.0272491, 0.410882, 0.614078, 1)
@@ -453,6 +453,11 @@ horizontal_alignment = 2
 script = ExtResource("5_nki8n")
 variable_type = 2
 variable_name = "score1_value"
+
+[node name="HighScoreMaster" type="Sprite2D" parent="Attract/high_score"]
+position = Vector2(-479, -207)
+scale = Vector2(0.77907, 0.5)
+texture = ExtResource("15_s0uyb")
 
 [node name="PlayButton" type="Sprite2D" parent="."]
 position = Vector2(203, 689)

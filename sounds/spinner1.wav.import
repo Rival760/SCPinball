@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://bkars81frltet"
-path="res://.godot/imported/Probe.wav-571ef397eaa6cb88b5e8ee4261878167.sample"
+uid="uid://cn60pol64f738"
+path="res://.godot/imported/spinner1.wav-a178dd9329cc8bcb82c7972f9c5afc6a.sample"
 
 [deps]
 
-source_file="res://sounds/effects/Probe.wav"
-dest_files=["res://.godot/imported/Probe.wav-571ef397eaa6cb88b5e8ee4261878167.sample"]
+source_file="res://sounds/spinner1.wav"
+dest_files=["res://.godot/imported/spinner1.wav-a178dd9329cc8bcb82c7972f9c5afc6a.sample"]
 
 [params]
 
