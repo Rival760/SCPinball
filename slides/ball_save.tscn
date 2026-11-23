@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://70dledka1uk3"]
 
 [ext_resource type="Texture2D" uid="uid://dk3qff6iojwnr" path="res://data/images/watercolor_art.png" id="1_g77tk"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_gxcdv"]
+[ext_resource type="Script" uid="uid://bi3xspwbsg20a" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_gxcdv"]
 [ext_resource type="FontFile" uid="uid://cn5gp36tail6t" path="res://data/fonts/EuroStyle Normal.ttf" id="2_blmqq"]
 
 [node name="BallSave" type="Control"]

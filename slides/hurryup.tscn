@@ -1,8 +1,8 @@
 [gd_scene load_steps=5 format=3 uid="uid://qf0s7w8q2k5a"]
 
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_kbnc3"]
+[ext_resource type="Script" uid="uid://bi3xspwbsg20a" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_kbnc3"]
 [ext_resource type="Texture2D" uid="uid://dsn0raartr05b" path="res://data/images/THP3zR7.png" id="2_d72ij"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_px1h6"]
+[ext_resource type="Script" uid="uid://cntfj4l5i2ktk" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_px1h6"]
 [ext_resource type="FontFile" uid="uid://cn5gp36tail6t" path="res://data/fonts/EuroStyle Normal.ttf" id="3_n2rlo"]
 
 [node name="Hurryup" type="Control"]

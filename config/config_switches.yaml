@@ -58,7 +58,7 @@ switches:
     number: 3208-9
     debounce: quick
   s_start:
-    number: 3208-11 # right outlane
+    number: 3208-26 # right outlane, 11 preior
     tags: start, add_player
   s_right_inlane:
     number: 3208-10
@@ -66,9 +66,9 @@ switches:
   s_left_inlane:
     number: 3208-14 #11, but currently used as start)
     tags: left_inlane, playfield_active
-  #s_right_outlane:
-    #number: 3208-X
-  #  tags: right_outlane, playfield_active
+  s_right_outlane:
+    number: 3208-11
+    tags: right_outlane, playfield_active
   s_left_outlane:
     number: 3208-13
     tags: left_outlane, playfield_active
