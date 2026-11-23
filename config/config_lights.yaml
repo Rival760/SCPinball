@@ -29,7 +29,79 @@ lights:
     number: playfield_exp-8-7
     type: rgb
 
+  l_pylon1_1:
+    number: playfield_exp-7-1
+    type: rgb  
+  
+  l_pylon1_2:
+    number: playfield_exp-7-2
+    type: rgb
+
+  l_pylon1_3:
+    number: playfield_exp-7-3
+    type: rgb
+
+  l_pylon1_4:
+    number: playfield_exp-7-4
+    type: rgb
+
+  l_pylon1_5:
+    number: playfield_exp-7-5
+    type: rgb
+
+  l_pylon1_6:
+    number: playfield_exp-7-6
+    type: rgb
+
+  l_pylon1_7:
+    number: playfield_exp-7-7
+    type: rgb
+
+  l_pylon1_8:
+    number: playfield_exp-7-8
+    type: rgb
+  
+  l_pylon2_1:
+    number: playfield_exp-7-9
+    type: rgb
+  
+  l_pylon2_2:
+    number: playfield_exp-7-10
+    type: rgb
+
+  l_pylon2_3:
+    number: playfield_exp-7-11  
+    type: rgb
+  
+  l_pylon2_4:
+    number: playfield_exp-7-12
+    type: rgb
+
+  l_pylon2_5:
+    number: playfield_exp-7-13
+    type: rgb
+
+  l_pylon2_6:
+    number: playfield_exp-7-14
+    type: rgb 
+
+  l_pylon2_7:
+    number: playfield_exp-7-15
+    type: rgb
+
+  l_pylon2_8:
+    number: playfield_exp-7-16
+    type: rgb
+
+  l_test_1:
+    number: playfield_exp-6-1
+    type: rgb
+  l_test_2  :
+    number: playfield_exp-6-2
+    type: rgb
+
 light_player:
   ball_starting:
     l_protoss_switch1:
       color: 00004D
+

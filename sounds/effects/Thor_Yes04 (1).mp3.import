@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ct5xooe0o01py"
+path="res://.godot/imported/Thor_Yes04 (1).mp3-0590514eb6dd86b23e743a0c31c0d7c6.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/Thor_Yes04 (1).mp3"
+dest_files=["res://.godot/imported/Thor_Yes04 (1).mp3-0590514eb6dd86b23e743a0c31c0d7c6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

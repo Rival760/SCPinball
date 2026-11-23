@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cemm72xkee8h"
+path="res://.godot/imported/Marine_Attack02.mp3-f433074f7635d9504ea7b1c48930091e.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/Not Used Yet/Marine_Attack02.mp3"
+dest_files=["res://.godot/imported/Marine_Attack02.mp3-f433074f7635d9504ea7b1c48930091e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

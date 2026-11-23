@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctlj3pf1jcj3y"
+path="res://.godot/imported/Marine_Death04.mp3-643887a0729c7bb17564d63cd04d7ab0.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/Not Used Yet/Marine_Death04.mp3"
+dest_files=["res://.godot/imported/Marine_Death04.mp3-643887a0729c7bb17564d63cd04d7ab0.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

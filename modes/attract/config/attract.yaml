@@ -47,3 +47,7 @@ show_player:
   mode_attract_started:
     attract_light_show:
       loops: -1
+    pylon1_rainbow:
+      loops: -1
+    pylon2_rainbow:
+      loops: -1

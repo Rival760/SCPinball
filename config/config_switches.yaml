@@ -113,3 +113,6 @@ switches:
     debounce: quick
   s_protoss_switch1:
     number: 3208-21
+  s_zerg_ramp1:
+    number: 3208-25
+    debounce: quick

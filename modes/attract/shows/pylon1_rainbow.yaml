@@ -1,0 +1,89 @@
+#show_version=6
+
+- duration: 2
+  lights:
+    l_pylon1_1: FF0000-f2s
+    l_pylon1_2: FF0000-f2s
+    l_pylon1_3: FF0000-f2s
+    l_pylon1_4: FF0000-f2s
+    l_pylon1_5: FF0000-f2s
+    l_pylon1_6: FF0000-f2s
+    l_pylon1_7: FF0000-f2s
+    l_pylon1_8: FF0000-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: FF8000-f2s
+    l_pylon1_2: FF8000-f2s
+    l_pylon1_3: FF8000-f2s
+    l_pylon1_4: FF8000-f2s
+    l_pylon1_5: FF8000-f2s
+    l_pylon1_6: FF8000-f2s
+    l_pylon1_7: FF8000-f2s
+    l_pylon1_8: FF8000-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: FFFF00-f2s
+    l_pylon1_2: FFFF00-f2s
+    l_pylon1_3: FFFF00-f2s
+    l_pylon1_4: FFFF00-f2s
+    l_pylon1_5: FFFF00-f2s
+    l_pylon1_6: FFFF00-f2s
+    l_pylon1_7: FFFF00-f2s
+    l_pylon1_8: FFFF00-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: 00FF00-f2s
+    l_pylon1_2: 00FF00-f2s
+    l_pylon1_3: 00FF00-f2s
+    l_pylon1_4: 00FF00-f2s
+    l_pylon1_5: 00FF00-f2s
+    l_pylon1_6: 00FF00-f2s
+    l_pylon1_7: 00FF00-f2s
+    l_pylon1_8: 00FF00-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: 00FFFF-f2s
+    l_pylon1_2: 00FFFF-f2s
+    l_pylon1_3: 00FFFF-f2s
+    l_pylon1_4: 00FFFF-f2s
+    l_pylon1_5: 00FFFF-f2s
+    l_pylon1_6: 00FFFF-f2s
+    l_pylon1_7: 00FFFF-f2s
+    l_pylon1_8: 00FFFF-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: 0000FF-f2s
+    l_pylon1_2: 0000FF-f2s
+    l_pylon1_3: 0000FF-f2s
+    l_pylon1_4: 0000FF-f2s
+    l_pylon1_5: 0000FF-f2s
+    l_pylon1_6: 0000FF-f2s
+    l_pylon1_7: 0000FF-f2s
+    l_pylon1_8: 0000FF-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: 8000FF-f2s
+    l_pylon1_2: 8000FF-f2s
+    l_pylon1_3: 8000FF-f2s
+    l_pylon1_4: 8000FF-f2s
+    l_pylon1_5: 8000FF-f2s
+    l_pylon1_6: 8000FF-f2s
+    l_pylon1_7: 8000FF-f2s
+    l_pylon1_8: 8000FF-f2s
+
+- duration: 2
+  lights:
+    l_pylon1_1: FF00FF-f2s
+    l_pylon1_2: FF00FF-f2s
+    l_pylon1_3: FF00FF-f2s
+    l_pylon1_4: FF00FF-f2s
+    l_pylon1_5: FF00FF-f2s
+    l_pylon1_6: FF00FF-f2s
+    l_pylon1_7: FF00FF-f2s
+    l_pylon1_8: FF00FF-f2s

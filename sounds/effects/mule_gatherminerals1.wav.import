@@ -2,13 +2,12 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://cn60pol64f738"
-path="res://.godot/imported/spinner1.wav-a178dd9329cc8bcb82c7972f9c5afc6a.sample"
+uid="uid://br8h2vie1yg7j"
+valid=false
 
 [deps]
 
-source_file="res://sounds/spinner1.wav"
-dest_files=["res://.godot/imported/spinner1.wav-a178dd9329cc8bcb82c7972f9c5afc6a.sample"]
+source_file="res://sounds/effects/mule_gatherminerals1.wav"
 
 [params]
 

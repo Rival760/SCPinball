@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cjt7qspo0s72p"
+path="res://.godot/imported/jacked-up-and-good-to-go.mp3-63861aa3e4637d01e00a42bf97313f2f.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/Not Used Yet/jacked-up-and-good-to-go.mp3"
+dest_files=["res://.godot/imported/jacked-up-and-good-to-go.mp3-63861aa3e4637d01e00a42bf97313f2f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

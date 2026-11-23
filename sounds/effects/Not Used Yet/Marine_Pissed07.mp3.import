@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctnh7oayws5l3"
+path="res://.godot/imported/Marine_Pissed07.mp3-f4611bec3d656183c3b9b3dabc974990.mp3str"
+
+[deps]
+
+source_file="res://sounds/effects/Not Used Yet/Marine_Pissed07.mp3"
+dest_files=["res://.godot/imported/Marine_Pissed07.mp3-f4611bec3d656183c3b9b3dabc974990.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

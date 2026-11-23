@@ -1,0 +1,12 @@
+[gd_resource type="AudioStreamRandomizer" load_steps=4 format=3 uid="uid://bawewquw6t4ul"]
+
+[ext_resource type="AudioStream" uid="uid://t7ul3sn7y1l0" path="res://sounds/effects/probe_gatherminerals0.wav" id="1_ndvfh"]
+[ext_resource type="AudioStream" uid="uid://c3j617xdukd0f" path="res://sounds/effects/probe_gatherminerals1.wav" id="2_kwcu3"]
+[ext_resource type="AudioStream" uid="uid://64q0q3k46c7f" path="res://sounds/effects/probe_gatherminerals2.wav" id="3_upl3b"]
+
+[resource]
+random_volume_offset_db = 1.2
+streams_count = 3
+stream_0/stream = ExtResource("1_ndvfh")
+stream_1/stream = ExtResource("2_kwcu3")
+stream_2/stream = ExtResource("3_upl3b")

@@ -5,7 +5,7 @@ master_volume:
 player1_score:
   expire: null
   expire_secs: null
-  value: 29550
+  value: 46525
 player5_score:
   expire: null
   expire_secs: null

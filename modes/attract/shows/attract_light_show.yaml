@@ -1,5 +1,6 @@
 #show_version=6
 
+
 - time: 0
   lights:
     l_protoss_switch1: "0000FF"
@@ -9,6 +10,26 @@
     l_gas_1: "0000FF"
     l_upper_display_3: "800080"
     l_gas_2: "00FF00"
+    l_pylon1_1: "0000FF"
+    l_pylon1_2: "0000FF"
+    l_pylon1_3: "0000FF"
+    l_pylon1_4: "0000FF"
+    l_pylon1_5: "0000FF"
+    l_pylon1_6: "0000FF"
+    l_pylon1_7: "0000FF"
+    l_pylon1_8: "0000FF"
+    l_pylon2_1: "FF0000"
+    l_pylon2_2: "FF0000"
+    l_pylon2_3: "FF0000"
+    l_pylon2_4: "FF0000"
+    l_pylon2_5: "FF0000"
+    l_pylon2_6: "FF0000"
+    l_pylon2_7: "FF0000"
+    l_pylon2_8: "FF0000"
+    l_test_1: "0000FF"
+    l_test_2: "800080"
+
+
 
 - time: 1
   lights:
@@ -19,6 +40,24 @@
     l_gas_1: "000044"
     l_upper_display_3: "200020"
     l_gas_2: "004400"
+    l_pylon1_1: "FF0000"
+    l_pylon1_2: "FF0000"
+    l_pylon1_3: "FF0000"
+    l_pylon1_4: "FF0000"
+    l_pylon1_5: "FF0000"
+    l_pylon1_6: "FF0000"
+    l_pylon1_7: "FF0000"
+    l_pylon1_8: "FF0000"
+    l_pylon2_1: "800080"
+    l_pylon2_2: "800080"
+    l_pylon2_3: "800080"
+    l_pylon2_4: "800080"
+    l_pylon2_5: "800080"
+    l_pylon2_6: "800080"
+    l_pylon2_7: "800080"
+    l_pylon2_8: "800080"
+    l_test_1: "FF0000"
+    l_test_2: "800080"
 
 - time: 2
   lights:
@@ -29,3 +68,23 @@
     l_gas_1: "0000FF"
     l_upper_display_3: "800080"
     l_gas_2: "00FF00"
+    l_pylon1_1: "800080"
+    l_pylon1_2: "800080"
+    l_pylon1_3: "800080"
+    l_pylon1_4: "800080"
+    l_pylon1_5: "800080"
+    l_pylon1_6: "800080"
+    l_pylon1_7: "800080"
+    l_pylon1_8: "800080"
+    l_pylon2_1: "0000FF"
+    l_pylon2_2: "0000FF"
+    l_pylon2_3: "0000FF"
+    l_pylon2_4: "0000FF"
+    l_pylon2_5: "0000FF"
+    l_pylon2_6: "0000FF"
+    l_pylon2_7: "0000FF"
+    l_pylon2_8: "0000FF"  
+    l_test_1: "800080"
+    l_test_2: "800080"
+
+  
