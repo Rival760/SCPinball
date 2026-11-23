@@ -44,4 +44,6 @@ timers:
         action: restart
 
 show_player:
-  mode_attract_started1: attract_light_show
+  mode_attract_started:
+    attract_light_show:
+      loops: -1

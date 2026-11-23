@@ -1,0 +1,16 @@
+#config_version=6
+
+shot_profiles:
+  protoss_switch1_profile:
+    loop: false
+    states:
+      - name: stage1
+        show: blink_slow_show
+      - name: stage2
+        show: blink_slow_show
+      - name: stage3
+        show: blink_fast_show
+      - name: stage4
+        show: blink_fast_show
+      - name: stage5
+        show: solid_show

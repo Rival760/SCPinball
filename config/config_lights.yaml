@@ -1,19 +1,35 @@
 #config_version=6
 
-#fast:
-  #rgb_buffer: 3
-  #hardware_led_fade_time: 10ms
-
-#lights:
-#Port 1
-  #led_0:
-    start_Channel: 0-0
-    subtype: led
+lights:
+  l_protoss_switch1:
+    number: playfield_exp-8-1
     type: rgb
-    tags: playfield_inserts
 
-  #led_1:
-    previous: led_0
-    subtype: led
+  l_minerals_2:
+    number: playfield_exp-8-2
     type: rgb
-    tags: playfield_inserts
+
+  l_upper_display_1:
+    number: playfield_exp-8-3
+    type: rgb
+
+  l_upper_display_2:
+    number: playfield_exp-8-4
+    type: rgb
+
+  l_gas_1:
+    number: playfield_exp-8-5
+    type: rgb
+
+  l_upper_display_3:
+    number: playfield_exp-8-6
+    type: rgb
+
+  l_gas_2:
+    number: playfield_exp-8-7
+    type: rgb
+
+light_player:
+  ball_starting:
+    l_protoss_switch1:
+      color: 00004D

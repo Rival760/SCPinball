@@ -36,184 +36,32 @@ fast:
       1616:
         model: FP-I/O-1616
         order: 2
+  exp:
+    port: auto
+    baud: 921600
+    debug: true
+    boards:
 
-switches:
-  s_cave_target_1:
-    number: 3208-22
-    tags: playfield_active
-  s_middle_1inch_target:
-    number: 1616-1
-    tags: playfield_active
-  s_left_orbit_target_1:
-    number: 1616-2
-    tags: playfield_active
-  s_battlecruiser_target_1:
-    number: 1616-3
-    tags: playfield_active
-  s_battlecruiser_target_2:
-    number: 1616-4
-    tags: playfield_active
-  s_zerg_target_1:
-    number: 1616-5
-    tags: playfield_active
-  s_base_target_1:
-    number: 3208-19
-    tags: playfield_active
-  s_base_target_2:
-    number: 3208-20
-    tags: playfield_active
-  s_base_target_3:
-    number: 3208-21
-    tags: playfield_active
-  s_upper_right_flipper_target:
-    number: 1616-6
-    tags: playfield_active
-  s_left_flipper:
-    number: 3208-27 #27 for upper flipper
-    tags: left_flipper
-  s_right_flipper:
-    number: 3208-24
-    tags: right_flipper
-  s_left_flipper_eos: #12 currently,
-      number: 3208-12
-  s_right_flipper_eos:
-      number: 3208-8
-  s_right_upper_flipper_eos:
-    number: 1616-7
-  #s_left_upper_flipper:
-    #number: 3208-27
-    #tags: left_upper_flipper
-  s_left_upper_flipper_eos:
-    number: 3208-18
-    type: NC
-  s_left_sling:
-    number: 3208-15
-    debounce: quick
-  s_right_sling:
-    number: 3208-9
-    debounce: quick
-  s_start:
-    number: 3208-11 # right outlane
-    tags: start, add_player
-  s_right_inlane:
-    number: 3208-10
-    tags: right_inlane, playfield_active
-  s_left_inlane:
-    number: 3208-14 #11, but currently used as start)
-    tags: left_inlane, playfield_active
-  #s_right_outlane:
-    #number: 3208-X
-  #  tags: right_outlane, playfield_active
-  s_left_outlane:
-    number: 3208-13
-    tags: left_outlane, playfield_active
-  s_pop_bump1:
-    number: 1616-0
-    tags: pop_bumper
-  s_pop_bump2:
-    number: 3208-17
-    tags: pop_bumper
-  s_spinner_1:
-    number: 3208-16
-    tags: spinner, playfield_active
-  s_trough1:
-    number: 3208-0
-    type: NC
-  s_trough2:
-    number: 3208-1
-    type: NC
-  s_trough3:
-    number: 3208-2
-    type: NC
-  s_trough4:
-    number: 3208-3
-    type: NC
-  s_trough5:
-    number: 3208-4
-    type: NC
-  s_trough6:
-    number: 3208-5
-    type: NC
-  s_trough_jam:
-    number: 3208-6
-    type: NC
-  s_plunger:
-    number: 3208-7
-    debounce: quick
-  #s_ramp_target_1:
-    #number: 3208-X
-   # tags: playfield_active
-  #s_orbit_target_1:
-    #number: 3208-Y
-    #tags: playfield_active
-  #s_bc_target_1:
-    #number: 3208-Z
-   # tags: playfield_active
-  #s_bc_target_2:
-    #number: 3208-A
-    #tags: playfield_active
-  #s_back_target_1:
-    #number: 3208-B
-   # tags: playfield_active
-  #s_upper_flipper_target_1:
-    #number: 3208-C
-   # tags: playfield_active
-
-
-
-
-coils:
-  c_flipper_left_main:
-    number: 3208-3
-    default_pulse_ms: 20
-  c_flipper_left_hold:
-    number: 3208-2
-    allow_enable: true
-    default_hold_power: 0.30 #chatgpt said to
-  c_flipper_right_main:
-    number: 3208-5
-    default_pulse_ms: 17
-  c_flipper_right_hold:
-    number: 3208-4
-    allow_enable: true
-    default_hold_power: 0.30
-  c_flipper_right_upper:
-    number: 1616-3
-    default_pulse_ms: 20
-  c_flipper_right_upper_hold:
-    number: 1616-2
-    allow_enable: true
-    default_hold_power: 0.30
-  c_flipper_left_upper:
-    number: 1616-5
-    default_pulse_ms: 10
-  c_flipper_left_upper_hold:
-    number: 1616-4
-    allow_enable: true
-    default_hold_power: 0.30
-  c_pop_bump1:
-    number: 1616-7
-    default_pulse_ms: 20
-  c_pop_bump2:
-    number: 1616-8
-    default_pulse_ms: 20
-  c_left_sling:
-    number: 3208-7
-    default_pulse_ms: 5 #20 was default
-    tags: playfield_active
-    platform_settings:
-      recycle_ms: 40
-  c_right_sling:
-    number: 3208-6
-    default_pulse_ms: 5 #20 was default
-    platform_settings:
-      recycle_ms: 40
-  c_trough_eject:
-    number: 3208-1
-    default_pulse_ms: 14
-    tags: trough_eject
+      playfield_exp:
+        model: FP-EXP-0081
+        led_fade_time: 0ms
 
 ball_devices:
+  bd_scoop:
+    ball_switches:
+      - s_scoop
+      - s_scoop2
+    eject_coil: c_scoop
+    eject_targets: playfield
+    eject_events:
+      s_scoop_active: 500ms
+  bd_scoop2:
+    ball_switches:
+      - s_scoop2
+    eject_coil: c_scoop2
+    eject_targets: playfield
+    eject_events:
+      s_scoop2_active: 500ms
   bd_trough:
     ball_switches:
       - s_trough1
@@ -253,6 +101,7 @@ autofire_coils:
   pop_bump2:
     switch: s_pop_bump2
     coil: c_pop_bump2
+    enable_events: ball_starting
 
 
 playfields:
@@ -292,10 +141,11 @@ displays:
     width: 1920
 
 config:
-  #- config_switches.yaml
+  - config_switches.yaml
   #- config_ball_devices.yaml
-  #- config_coils.yaml
-  #- config_lights.yaml
+  - config_coils.yaml
+  - config_lights.yaml
+  - config_shots.yaml
 
 game:
   add_player_switch_tag: add_player
@@ -319,7 +169,5 @@ player_vars:
   gas:
     initial_value: 150
   supply:
-    initial_value: 15
+    initial_value: 14
 
-#switch_player:
-  #s_spinner_1_active: play_spinner_1sound

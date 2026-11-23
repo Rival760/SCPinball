@@ -18,17 +18,49 @@ event_player:
     - stop_hero_select_mode
   #right_bumpershot_hit: start_mode_hurryup
 
+
 sound_player:
   mode_base_started:
     WoL1:
       bus: music
   s_spinner_active:
     spinner:
-      bus: effects
+  s_pop_bump1_active:
+    spinner:
+  s_pop_bump2_active:
+    spinner:
   ball_started:
-    spinner1:
-      bus: effects
-
+    spinner:
+  s_left_sling_active:
+    spinner:
+  s_right_sling_active:
+    spinner:
+  s_base_target_1_active:
+    probe_gather_pool:
+  s_base_target_2_active:
+    probe_gather_pool:
+  s_base_target_3_active:
+    probe_gather_pool:
+  s_left_inlane_active:
+    Marine_Ready00:
+  s_right_inlane_active:
+    Marine_What02:
+  s_left_outlane_active:
+    Marine_Pissed12:
+  #s_right_outlane_active:
+    #Marine_Pissed07:
+  s_battlecruiser_target_1_active:
+    Battlecruiser_Yes02:
+  s_battlecruiser_target_2_active:
+    Battlecruiser_Yes04:
+  s_left_orbit_target_1_active:
+    Marine_Help00:
+  s_middle_1inch_target_active:
+    Marine_Yes02:
+  s_upper_right_flipper_target_active:
+    Thor_Yes04:
+  s_cave_target_1_active:
+    Abathur_Terminate:
 
 
 variable_player:
@@ -135,15 +167,12 @@ variable_player:
     score: 0
 
 
-
-
-
-
 shots:
-  my_first_shot:
-    switch: s_right_sling
-  shot_left_sling:
-    switch: s_left_sling
+  protoss_switch1:
+    switch: s_protoss_switch1
+    profile: protoss_switch1_profile
+
+
 
   #right_bumpershot:
     #switches: s_right_bumper

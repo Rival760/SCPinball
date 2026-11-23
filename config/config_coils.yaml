@@ -3,30 +3,62 @@
 coils:
   c_flipper_left_main:
     number: 3208-3
-    default_pulse_ms: 10  #20 was default
+    default_pulse_ms: 25
   c_flipper_left_hold:
     number: 3208-2
     allow_enable: true
+    default_hold_power: 1 #was 0.40
   c_flipper_right_main:
     number: 3208-5
-    default_pulse_ms: 10
+    default_pulse_ms: 17
   c_flipper_right_hold:
     number: 3208-4
     allow_enable: true
+    default_hold_power: 1
+  c_flipper_right_upper:
+    number: 1616-3
+    default_pulse_ms: 20
+  c_flipper_right_upper_hold:
+    number: 1616-2
+    allow_enable: true
+    default_hold_power: 1
+  c_flipper_left_upper:
+    number: 1616-5
+    default_pulse_ms: 10
+  c_flipper_left_upper_hold:
+    number: 1616-4
+    allow_enable: true
+    default_hold_power: 1
+  c_pop_bump1:
+    number: 1616-7
+    default_pulse_ms: 20
+  c_pop_bump2:
+    number: 1616-8
+    default_pulse_ms: 20
   c_left_sling:
     number: 3208-7
-    default_pulse_ms: 1 #20 was default
+    default_pulse_ms: 10 #20 was default
     tags: playfield_active
     platform_settings:
       recycle_ms: 40
   c_right_sling:
     number: 3208-6
-    default_pulse_ms: 3 #20 was default
+    default_pulse_ms: 10 #20 was default
     platform_settings:
       recycle_ms: 40
+  c_scoop:
+    number: 1616-9
+    default_pulse_ms: 20
+  c_scoop2:
+    number: 1616-10
+    default_pulse_ms: 20
+  #c_magnet:
+  #  number: 1616-11
   c_trough_eject:
     number: 3208-1
-    default_pulse_ms: 20
+    default_pulse_ms: 15
+    tags: trough_eject
+
 
 autofire_coils:
   left_sling:
@@ -37,3 +69,10 @@ autofire_coils:
     coil: c_right_sling
     switch: s_right_sling
     enable_events: ball_starting
+  pop_bump1:
+    coil: c_pop_bump1
+    switch: s_pop_bump1
+    enable_events: ball_starting
+  pop_bump2:
+    switch: s_pop_bump2
+    coil: c_pop_bump2

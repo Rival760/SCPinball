@@ -1,7 +1,31 @@
 #show_version=6
+
 - time: 0
   lights:
-    l_light1: '7A2AB9'
-- time: '+1'
+    l_protoss_switch1: "0000FF"
+    l_minerals_2: "00FF00"
+    l_upper_display_1: "800080"
+    l_upper_display_2: "800080"
+    l_gas_1: "0000FF"
+    l_upper_display_3: "800080"
+    l_gas_2: "00FF00"
+
+- time: 1
   lights:
-    l_light1: '0000C8'
+    l_protoss_switch1: "000044"
+    l_minerals_2: "004400"
+    l_upper_display_1: "200020"
+    l_upper_display_2: "200020"
+    l_gas_1: "000044"
+    l_upper_display_3: "200020"
+    l_gas_2: "004400"
+
+- time: 2
+  lights:
+    l_protoss_switch1: "0000FF"
+    l_minerals_2: "00FF00"
+    l_upper_display_1: "800080"
+    l_upper_display_2: "800080"
+    l_gas_1: "0000FF"
+    l_upper_display_3: "800080"
+    l_gas_2: "00FF00"

@@ -1,0 +1,7 @@
+#show_version=6
+- lights:
+    l_protoss_switch1: blue
+  duration: 100ms
+- lights:
+    l_protoss_switch1: off
+  duration: 100ms
