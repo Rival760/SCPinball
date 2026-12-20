@@ -17,18 +17,15 @@ switches:
   s_battlecruiser_target_2:
     number: 1616-4
     tags: playfield_active
-  s_zerg_target_1:
+  s_zerg_ramp_target_2:
     number: 1616-5
     tags: playfield_active
-  #s_base_target_1:
-    #number: 3208-19
-    #tags: playfield_active
-  #s_base_target_2:
-    #number: 3208-20
-    #tags: playfield_active
-  #s_base_target_3:
-    #number: 3208-21
-    #tags: playfield_active
+  s_base_target_1:
+    number: 3208-19
+    tags: playfield_active
+  s_base_target_2:
+    number: 3208-20
+    tags: playfield_active
   s_upper_right_flipper_target:
     number: 1616-6
     tags: playfield_active
@@ -43,8 +40,8 @@ switches:
   s_right_flipper_eos:
       number: 3208-8
   s_right_upper_flipper_eos:
-    number: 1616-7  #changed from 1616-7, s_right_upper_flipper_eos, to s_opto_1 for test
-    type: NC
+    number: 1616-7
+    type: NO
     platform_settings:
       debounce_open: 2ms
       debounce_close: 2ms
@@ -66,9 +63,9 @@ switches:
   s_left_inlane:
     number: 3208-14 #11, but currently used as start)
     tags: left_inlane, playfield_active
-  #s_right_outlane:
-    #number: 3208-X
-  #  tags: right_outlane, playfield_active
+  s_right_outlane:
+    number: 3208-11
+    tags: right_outlane, playfield_active
   s_left_outlane:
     number: 3208-13
     tags: left_outlane, playfield_active
@@ -87,6 +84,12 @@ switches:
   s_scoop2:
     number: 3208-28
     tags: scoop
+  s_front_scoop_right_target:
+    number: 3208-30
+    tags: playfield_active
+  s_front_scoop_left_target:
+    number: 3208-31
+    tags: playfield_active
   s_trough1:
     number: 3208-0
     type: NC

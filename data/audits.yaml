@@ -23,7 +23,7 @@ missing_switches:
   s_spinner: 2
   s_start: 2
   s_target: 94
-  s_zerg_target_1: 40
+  s_zerg_ramp_target_2: 40
 player:
   score:
     average: 154390
@@ -93,4 +93,4 @@ switches:
   s_trough_jam: 602
   s_upper_right_flipper_target: 170
   s_zerg_ramp1: 8
-  s_zerg_target_1: 68
+  s_zerg_ramp_target_2: 68

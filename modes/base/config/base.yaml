@@ -96,7 +96,7 @@ variable_player:
     score: 4000
     minerals: 25
 
-  s_zerg_target_1_active:
+  s_zerg_ramp_target_2_active:
     score: 3500
     gas: 15
 
