@@ -1,28 +1,23 @@
 events:
-  game_ended: 55
-  game_started: 454
+  game_ended: 56
+  game_started: 455
 missing_switches:
   s_action: 3
   s_base_target_1: 20
   s_base_target_2: 21
   s_base_target_3: 20
-  s_battlecruiser_target_2: 69
+  s_battlecruiser_target_1: 1
+  s_battlecruiser_target_2: 70
   s_left_orbit_target_1: 3
-  s_left_outlane: 1
   s_left_slingshot: 100
-  s_pop_bump1: 1
-  s_protoss_switch1: 1
   s_ramp_made: 1
-  s_right_outlane: 1
   s_right_slingshot: 85
-  s_right_upper_flipper_eos: 184
-  s_scoop: 2
-  s_spinner: 3
-  s_start: 1
+  s_right_upper_flipper_eos: 185
+  s_start: 2
   s_target: 94
 player:
   score:
-    average: 144858
+    average: 143774
     top:
     - 3008016
     - 695065
@@ -34,12 +29,12 @@ player:
     - 297167
     - 228118
     - 207203
-    total: 64
+    total: 65
 shots:
   hurryup: 106
   left_bumper: 265
   my_first_shot: 2629
-  protoss_switch1: 22
+  protoss_switch1: 24
   right_bumper: 369
   right_bumper_shot: 115
   right_bumpershot: 198
@@ -51,43 +46,43 @@ switches:
   s_base_target_3: 120
   s_battlecruiser_target_1: 209
   s_battlecruiser_target_2: 28
-  s_cave_target_1: 46
+  s_cave_target_1: 51
   s_left_bumper: 341
-  s_left_flipper: 5990
-  s_left_flipper_eos: 1821
-  s_left_inlane: 2599
+  s_left_flipper: 6061
+  s_left_flipper_eos: 1890
+  s_left_inlane: 2602
   s_left_orbit_target_1: 44
-  s_left_outlane: 151
-  s_left_sling: 1508
+  s_left_outlane: 153
+  s_left_sling: 1515
   s_left_slingshot: 0
-  s_left_upper_flipper_eos: 2348
-  s_middle_1inch_target: 126
-  s_plunger: 1205
-  s_pop_bump1: 1241
-  s_pop_bump2: 663
-  s_protoss_switch1: 22
+  s_left_upper_flipper_eos: 2417
+  s_middle_1inch_target: 130
+  s_plunger: 1208
+  s_pop_bump1: 1242
+  s_pop_bump2: 671
+  s_protoss_switch1: 24
   s_ramp_made: 0
   s_right_bumper: 402
-  s_right_flipper: 4908
-  s_right_flipper_eos: 3770
-  s_right_inlane: 2538
-  s_right_outlane: 8
-  s_right_sling: 2515
+  s_right_flipper: 4949
+  s_right_flipper_eos: 3810
+  s_right_inlane: 2545
+  s_right_outlane: 10
+  s_right_sling: 2523
   s_right_slingshot: 1
   s_right_upper_flipper_eos: 0
-  s_scoop: 845
-  s_scoop2: 36
-  s_spinner: 1227
+  s_scoop: 862
+  s_scoop2: 37
+  s_spinner: 1328
   s_spinner_1: 592
   s_start: 570
   s_target: 1
-  s_trough1: 911
-  s_trough2: 792
-  s_trough3: 769
-  s_trough4: 790
-  s_trough5: 339
-  s_trough6: 287
-  s_trough_jam: 626
-  s_upper_right_flipper_target: 184
-  s_zerg_ramp1: 13
-  s_zerg_target_1: 96
+  s_trough1: 914
+  s_trough2: 795
+  s_trough3: 772
+  s_trough4: 793
+  s_trough5: 342
+  s_trough6: 290
+  s_trough_jam: 629
+  s_upper_right_flipper_target: 187
+  s_zerg_ramp1: 16
+  s_zerg_target_1: 100
