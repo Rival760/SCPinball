@@ -55,7 +55,7 @@ switches:
     number: 3208-9
     debounce: quick
   s_start:
-    number: 3208-11 # right outlane
+    number: 3208-26 # right outlane, 11 preior
     tags: start, add_player
   s_right_inlane:
     number: 3208-10

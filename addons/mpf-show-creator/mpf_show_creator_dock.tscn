@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://b4tyyjcjwxj7d"]
 
-[ext_resource type="Script" path="res://addons/mpf-show-creator/mpf_show_creator_dock.gd" id="1_ainif"]
+[ext_resource type="Script" uid="uid://brgiqxv4kbc7w" path="res://addons/mpf-show-creator/mpf_show_creator_dock.gd" id="1_ainif"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ln2sr"]
 bg_color = Color(0.188235, 0.188235, 0.188235, 1)

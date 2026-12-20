@@ -1,13 +1,13 @@
 [gd_scene load_steps=17 format=3 uid="uid://eeux2q375heh"]
 
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ag2sm"]
-[ext_resource type="VideoStream" path="res://data/videos/StarCraft II Legacy of the Void Opening Cinematic.ogv" id="2_574nh"]
+[ext_resource type="Script" uid="uid://bi3xspwbsg20a" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ag2sm"]
+[ext_resource type="VideoStream" uid="uid://bpphx5vkarcby" path="res://data/videos/StarCraft II Legacy of the Void Opening Cinematic.ogv" id="2_574nh"]
 [ext_resource type="Texture2D" uid="uid://cl22u4w7jco5d" path="res://data/images/attract/attract_kerrigan.jpg" id="2_es7b4"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_am0ht"]
+[ext_resource type="Script" uid="uid://c0u0rr3x0cwop" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_am0ht"]
 [ext_resource type="FontFile" uid="uid://itjrbyf3fioa" path="res://data/fonts/Starcraft Normal.ttf" id="3_taiwo"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="4_fyot2"]
+[ext_resource type="Script" uid="uid://c0qwpg4htewwj" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="4_fyot2"]
 [ext_resource type="Theme" uid="uid://yhd7e46acarb" path="res://Game_overlay_White.tres" id="5_mnfh1"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="5_nki8n"]
+[ext_resource type="Script" uid="uid://cntfj4l5i2ktk" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="5_nki8n"]
 [ext_resource type="Texture2D" uid="uid://dounln3l35d26" path="res://addons/mpf-gmc/images/logo_mpf.png" id="6_2spuy"]
 [ext_resource type="FontFile" uid="uid://cn5gp36tail6t" path="res://data/fonts/EuroStyle Normal.ttf" id="6_iqu0a"]
 [ext_resource type="Texture2D" uid="uid://bnyavkfekag3i" path="res://data/images/attract/StarCraft_Logo.png" id="8_viow0"]
@@ -39,7 +39,6 @@ stream = ExtResource("2_574nh")
 autoplay = true
 expand = true
 script = ExtResource("3_am0ht")
-preview_in_editor = true
 
 [node name="Code version" type="Label" parent="."]
 visible = false

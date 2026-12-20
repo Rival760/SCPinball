@@ -1,9 +1,9 @@
 [gd_scene load_steps=10 format=3 uid="uid://dk5ujfkr0ylh7"]
 
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_fog0k"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="4_oww14"]
+[ext_resource type="Script" uid="uid://bi3xspwbsg20a" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_fog0k"]
+[ext_resource type="Script" uid="uid://c0qwpg4htewwj" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="4_oww14"]
 [ext_resource type="Texture2D" uid="uid://ccrg5nplj3jh5" path="res://data/images/hero_select/Jim_Raynor.jpg" id="6_2jut1"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="6_42e6u"]
+[ext_resource type="Script" uid="uid://cntfj4l5i2ktk" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="6_42e6u"]
 [ext_resource type="Theme" uid="uid://yhd7e46acarb" path="res://Game_overlay_White.tres" id="6_o47cl"]
 [ext_resource type="Texture2D" uid="uid://n0c0qjk13754" path="res://data/images/hero_select/Kerrigan.jpg" id="7_huta8"]
 [ext_resource type="FontFile" uid="uid://cn5gp36tail6t" path="res://data/fonts/EuroStyle Normal.ttf" id="7_m2652"]
