@@ -35,7 +35,7 @@ switches:
   s_right_flipper:
     number: 3208-24
     tags: right_flipper
-  s_left_flipper_eos: #12 currently,
+  s_left_flipper_eos:
       number: 3208-12
   s_right_flipper_eos:
       number: 3208-8
