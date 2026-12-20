@@ -50,7 +50,6 @@ ball_devices:
   bd_scoop:
     ball_switches:
       - s_scoop
-      - s_scoop2
     eject_coil: c_scoop
     eject_targets: playfield
     eject_events:
