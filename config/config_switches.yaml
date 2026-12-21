@@ -17,6 +17,30 @@ switches:
   s_battlecruiser_target_2:
     number: 1616-4
     tags: playfield_active
+  s_battlecruiser_opto_1:
+    number: 1616-8
+    tags: playfield_active
+  s_outer_orbit_left:
+    number: 1616-9
+    tags: playfield_active
+  s_inner_orbit_right:
+    number: 1616-10
+    tags: playfield_active
+  s_outer_orbit_right:
+    number: 1616-11
+    tags: playfield_active
+  s_battlecruiser_opto_2:
+    number: 1616-12
+    tags: playfield_active
+  s_base_lane:
+    number: 1616-13
+    tags: playfield_active
+  s_battlecruiser_opto_3:
+    number: 1616-14
+    tags: playfield_active
+  s_zerg_ramp_entrance:
+    number: 1616-15
+    tags: playfield_active
   s_zerg_ramp_target_2:
     number: 1616-5
     tags: playfield_active
@@ -47,7 +71,7 @@ switches:
       debounce_close: 2ms
   s_left_upper_flipper_eos:
     number: 3208-18
-    type: NC
+    type: Na
   s_left_sling:
     number: 3208-15
     debounce: quick
